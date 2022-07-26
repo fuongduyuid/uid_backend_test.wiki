@@ -13,7 +13,6 @@
 ### 3 1 3 6 = 8
 
 ## 4. Trả lời câu hỏi cho hình dưới đây
-![Which cup filled first?](https://ibb.co/B3Qqvb1)
 
-## 5. Điền số còn thiếu trong dấu “?”
-![Fill in the ?](https://ibb.co/2vpWtTK)
+## 5. Điền số còn thiếu trong dấu “?
+![Fill in the ?](https://freeimage.host/i/S76iGa)
